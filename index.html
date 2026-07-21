@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyhut Travels | Premium Travel & Visa Services</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between antialiased selection:bg-teal-500 selection:text-slate-950">
+
+    <!-- Background Accent Glows -->
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-teal-500/10 blur-[140px] pointer-events-none -z-10 rounded-full"></div>
+    <div class="fixed bottom-0 right-0 w-[500px] h-[300px] bg-blue-600/10 blur-[140px] pointer-events-none -z-10 rounded-full"></div>
+
+    <!-- Header Navigation -->
+    <header class="border-b border-slate-800/60 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="p-2 bg-gradient-to-br from-teal-400 to-blue-600 rounded-xl text-slate-950">
+                    <i data-lucide="plane-takeoff" class="w-6 h-6 stroke-[2.5]"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-white uppercase">Skyhut <span class="text-teal-400">Travels</span></span>
+            </div>
+            <a href="https://wa.me/923032123256" target="_blank" class="inline-flex items-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold px-5 py-2.5 rounded-full transition-all text-sm shadow-lg shadow-teal-500/20">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>Contact Us</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-6xl mx-auto px-6 py-16 flex-grow flex flex-col justify-center">
+        
+        <!-- Hero Section -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-teal-400 text-xs font-medium tracking-wide uppercase">
+                <i data-lucide="compass" class="w-3.5 h-3.5"></i> Trusted Travel Partner
+            </div>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white">
+                Seamless Travel Solutions for Global Destinations
+            </h1>
+            <p class="text-slate-400 text-lg leading-relaxed">
+                Expert Visa Assistance, Custom Holiday Packages, Flight Bookings, and Comprehensive Travel Management Consultancy.
+            </p>
+        </div>
+
+        <!-- Info Cards Grid -->
+        <div class="grid md:grid-cols-3 gap-6 my-8">
+            
+            <!-- Address Card -->
+            <div class="glass-card p-8 rounded-2xl hover:border-teal-500/40 transition-all duration-300">
+                <div class="p-3 bg-slate-900 rounded-xl w-fit text-teal-400 mb-6 border border-slate-800">
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-slate-400 text-xs uppercase tracking-wider font-semibold mb-2">Office Address</h3>
+                <p class="text-slate-200 font-medium text-base leading-relaxed">
+                    19, E Block, Iqra Plaza,<br>
+                    Canal View Main Gate Market,<br>
+                    <span class="text-white font-semibold">Gujranwala, Pakistan</span>
+                </p>
+            </div>
+
+            <!-- Contact Card -->
+            <div class="glass-card p-8 rounded-2xl hover:border-teal-500/40 transition-all duration-300">
+                <div class="p-3 bg-slate-900 rounded-xl w-fit text-teal-400 mb-6 border border-slate-800">
+                    <i data-lucide="phone" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-slate-400 text-xs uppercase tracking-wider font-semibold mb-2">Direct Phone & WhatsApp</h3>
+                <a href="https://wa.me/923032123256" target="_blank" class="block text-2xl font-bold text-white hover:text-teal-400 transition-colors my-1">
+                    0303 2123256
+                </a>
+                <p class="text-slate-400 text-sm mt-2">Available for consultations & bookings</p>
+            </div>
+
+            <!-- Management Card -->
+            <div class="glass-card p-8 rounded-2xl hover:border-teal-500/40 transition-all duration-300">
+                <div class="p-3 bg-slate-900 rounded-xl w-fit text-teal-400 mb-6 border border-slate-800">
+                    <i data-lucide="user-check" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-slate-400 text-xs uppercase tracking-wider font-semibold mb-2">Managing Director</h3>
+                <p class="text-2xl font-bold text-white capitalize my-1">
+                    Zaman Saleem
+                </p>
+                <p class="text-slate-400 text-sm mt-2">Skyhut Travels Management</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-900 bg-slate-950/90 py-8">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+            <p>&copy; 2026 Skyhut Travels. All rights reserved.</p>
+            <p class="flex items-center gap-1">
+                <span>Gujranwala, Pakistan</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
